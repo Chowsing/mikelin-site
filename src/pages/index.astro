@@ -142,7 +142,7 @@ const personSchema = {
       <article class="content-card">
         <SectionTitle title="獲獎榮譽" />
         <ul class="plain-list">
-          {awards.map((item) => <li>{item.text}</li>)}
+          {awards.map((item) => <li>{item.text.split('\n').map((line, i) => <>{i > 0 && <br />}{line}</>)}</li>)}
         </ul>
       </article>
     </div>
