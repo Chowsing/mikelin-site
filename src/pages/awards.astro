@@ -23,7 +23,7 @@ const categoryOrder = mergePreferredOrder(
               {(groups[category] ?? []).map((award) => (
                 <article class="award-card">
                   <p class="kicker">{award.year ?? '未註明年份'}</p>
-                  <p>{award.text}</p>
+                  <p>{award.text.split('\n').map((line, i) => <>{i > 0 && <br />}{line}</>)}</p>
                 </article>
               ))}
             </div>
