@@ -1,15 +1,9 @@
 - category: 專題參賽
   year: 2026
-  text: |-
-    第一名：2026國立臺南大學資訊工程學系畢業專題展覽 智慧感知與訊號分析組
-    專題名稱：壓縮三維基礎模型：以教師初始化蒸餾與全域投影切片實現可部署的 VGGT
-    參賽學生：黃子齊、林崇瑋、陳冠友
+  text: "第一名：2026國立臺南大學資訊工程學系畢業專題展覽 智慧感知與訊號分析組　專題名稱：壓縮三維基礎模型：以教師初始化蒸餾與全域投影切片實現可部署的 VGGT　參賽學生：黃子齊、林崇瑋、陳冠友"
 - category: 專題參賽
   year: 2026
-  text: |-
-    第二名、AI協作創新獎：2026國立臺南大學資訊工程學系畢業專題展覽 智慧推論與決策系統組
-    專題名稱：PROVE-3D：漸進式視覺證據驗證之零樣本開放詞彙三維視覺定位
-    參賽學生：羅偉暐、莊旻芳、李安以
+  text: "第二名、AI協作創新獎：2026國立臺南大學資訊工程學系畢業專題展覽 智慧推論與決策系統組　專題名稱：PROVE-3D：漸進式視覺證據驗證之零樣本開放詞彙三維視覺定位　參賽學生：羅偉暐、莊旻芳、李安以"
 - category: 論文發表
   year: 2026
   text: "最佳學生論文獎：2026 International Computer Symposium (ICS 2026)，臺北，2026年10月29–31日。論文題目：Compressing a 3D Foundation Model: Teacher-Initialized Distillation and Global Projection Slicing for Deployable VGGT。"
